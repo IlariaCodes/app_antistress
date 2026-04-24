@@ -1,0 +1,337 @@
+
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow: hidden;
+  }
+
+  /*  PAGINA INIZIALE */
+  .container {
+      width: 100vw;
+      height: 100vh;
+      background: linear-gradient(to bottom, #87CEEB, #B0E0E6);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+  }
+
+  /* nuvolette fatte con l'aiuto dell'AI*/
+  .sfondo {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+  }
+
+  .nuvola {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.9;
+  }
+
+  .nuvola-statica {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.9;
+  }
+
+
+  .nuvola::before,
+  .nuvola::after {
+      content: '';
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+  }
+
+  .nuvola-1 {
+      width: 120px;
+      height: 40px;
+      top: 10%;
+      left: 10%;
+  }
+  .nuvola-1::before {
+      width: 50px;
+      height: 50px;
+      top: -25px;
+      left: 15px;
+  }
+  .nuvola-1::after {
+      width: 60px;
+      height: 60px;
+      top: -35px;
+      left: 45px;
+  }
+
+  .nuvola-2 {
+      width: 160px;
+      height: 50px;
+      top: 20%;
+      right: 15%;
+  }
+  .nuvola-2::before {
+      width: 70px;
+      height: 70px;
+      top: -35px;
+      left: 20px;
+  }
+  .nuvola-2::after {
+      width: 80px;
+      height: 80px;
+      top: -45px;
+      left: 60px;
+  }
+
+  .nuvola-3 {
+      width: 100px;
+      height: 35px;
+      top: 40%;
+      left: 5%;
+  }
+  .nuvola-3::before {
+      width: 40px;
+      height: 40px;
+      top: -20px;
+      left: 10px;
+  }
+  .nuvola-3::after {
+      width: 50px;
+      height: 50px;
+      top: -28px;
+      left: 35px;
+  }
+
+  .nuvola-4 {
+      width: 140px;
+      height: 45px;
+      top: 35%;
+      right: 20%;
+  }
+  .nuvola-4::before {
+      width: 60px;
+      height: 60px;
+      top: -30px;
+      left: 18px;
+  }
+  .nuvola-4::after {
+      width: 70px;
+      height: 70px;
+      top: -40px;
+      left: 50px;
+  }
+
+  .nuvola-5 {
+      width: 180px;
+      height: 55px;
+      bottom: 15%;
+      left: 25%;
+  }
+  .nuvola-5::before {
+      width: 75px;
+      height: 75px;
+      top: -40px;
+      left: 22px;
+  }
+  .nuvola-5::after {
+      width: 85px;
+      height: 85px;
+      top: -50px;
+      left: 65px;
+  }
+
+
+
+  .stellina {
+      position: absolute;
+      font-size: 20px;
+      color: yellow;
+      text-shadow: 0 0 10px gold;
+  }
+
+  .stellina:nth-child(6) { top: 8%; left: 15%; }
+  .stellina:nth-child(7) { top: 12%; left: 35%; }
+  .stellina:nth-child(8) { top: 6%; left: 55%; }
+  .stellina:nth-child(9) { top: 14%; left: 75%; }
+  .stellina:nth-child(10) { top: 8%; left: 90%; }
+
+  /* Contenuto principale */
+  .contenuto {
+      z-index: 10;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(5px);
+  }
+
+  .contenuto h1 {
+      font-size: 2.5rem;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      margin-bottom: 30px;
+  }
+
+  #quote-testo {
+    color: #1a1a2e;
+  }
+
+  .quote {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #333;
+      line-height: 1.5;
+  }
+
+  .autore {
+      font-size: 1rem;
+      color: #666;
+      margin-top: 15px;
+      text-align: center;
+  }
+
+  #btn-start {
+      background: linear-gradient(to bottom, #4CAF50, #45a049);
+      color: white;
+      font-size: 1.3rem;
+      font-weight: bold;
+      padding: 12px 70px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin-top: 30px;
+  }
+
+  #btn-start:hover {
+      transform: scale(1.05);
+      box-shadow: 0 7px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  #btn-start:active {
+      transform: scale(0.98);
+  }
+
+  #div-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #div-btn a {
+    color: #FB5B75;
+    margin: 20px 0;
+    font-weight: 700;
+  }
+
+  /* Stili per pagina info */
+  .contenuto-info {
+      text-align: left;
+      max-height: 85vh;
+      overflow-y: auto;
+  }
+
+  .contenuto-info h1 {
+      text-align: center;
+  }
+
+  .contenuto-info h2 {
+      font-size: 1.4rem;
+      color: #FB5B75;
+      text-shadow: 1px 1px 3px rgba(238, 210, 247, 0.3);
+      margin-top: 25px;
+      margin-bottom: 15px;
+  }
+
+  .contenuto-info p {
+      font-size: 1rem;
+      color: #f0f0f0;
+      line-height: 1.6;
+  }
+
+  .contenuto-info ul {
+      color: #f0f0f0;
+      margin: 15px 0;
+      padding-left: 25px;
+  }
+
+  .contenuto-info li {
+      margin-bottom: 8px;
+  }
+
+  .quote-box {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+  }
+  
+/* PAGINA INFO */
+
+.contenuto-info P, li {
+    color: #FB5B75;
+}
+#div-btn a {
+    text-align: center;
+}
+
+  
+
+  
+
+/* PAGINA RESPIRAZIONE */
+  .pagina-respirazione {
+      background: #1a1a2e;
+  }
+
+  .container-respirazione {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+  }
+
+  .container-respirazione h1 {
+      font-size: 2rem;
+      color: white;
+      margin-bottom: 10px;
+  }
+
+  .ciclo-info {
+      font-size: 1.2rem;
+      color: #FB5B75;
+      margin-bottom: 30px;
+  }
+
+  .cerchio-container {
+      width: 400px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+  }
+
+  #cerchio {
+      width: 100px;
+      height: 100px;
+      background: rgb(147, 211, 234);
+      border-radius: 50%;
+      box-shadow: 0 0 30px rgba(74, 144, 217, 0.5);
+      /* La transizione è gestita dal JavaScript */
+  }
+
+
